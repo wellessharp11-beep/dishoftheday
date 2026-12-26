@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="hosting" content="static">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dish of the Day</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/logo-onion-fire-icon.svg">
+  <meta name="theme-color" content="#2A2A2D">
+  <meta name="description" content="A new dish to cook every day. Drag ingredients together and onto the appliances, and learn the real recipe.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Kitchen behind the game. Outside #app so re-rendering never restarts the clock and clouds. -->
+  <div class="kitchen" aria-hidden="true">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/kitchen/kitchen-background.svg">
+      <img src="assets/kitchen/animation-kitchen-clock-and-clouds.svg" alt="" draggable="false">
+    </picture>
+  </div>
+  <div id="app" class="app">
+    <p class="loading">Loading…</p>
+    <noscript><p>Dish of the Day needs JavaScript turned on.</p></noscript>
+  </div>
+  <script type="module" src="src/ui/app.js"></script>
+</body>
+</html>
