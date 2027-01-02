@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-label="Grill flames"><style>
+@keyframes flick{0%{transform:scaleY(.75)}50%{transform:scaleY(1.25)}100%{transform:scaleY(.9)}}
+@keyframes glow{from{opacity:.35}to{opacity:1}}
+@keyframes elem{from{fill:#E86A1A}to{fill:#FFB35A}}
+@keyframes shake{0%,100%{transform:translate(0,0)}25%{transform:translate(-5px,2px)}75%{transform:translate(5px,-2px)}}
+@keyframes spin{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes lidcycle{0%,25%{transform:none}45%,75%{transform:translate(-30px,-90px) rotate(-24deg)}95%,100%{transform:none}}
+@keyframes lidshut{0%,20%{transform:scaleY(1)}40%,70%{transform:scaleY(0)}90%,100%{transform:scaleY(1)}}
+@keyframes lidopen{0%,20%{transform:scaleY(0)}40%,70%{transform:scaleY(1)}90%,100%{transform:scaleY(0)}}
+@keyframes showopen{0%,30%{opacity:0}40%,70%{opacity:1}80%,100%{opacity:0}}
+@keyframes door{0%,15%{transform:scaleX(1)}40%,70%{transform:scaleX(.09)}95%,100%{transform:scaleX(1)}}
+@keyframes lightdoor{0%,20%{opacity:.2}35%,75%{opacity:1}90%,100%{opacity:.2}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-70px);opacity:0}}
+@keyframes dip{0%,20%{transform:translateY(0)}40%,75%{transform:translateY(190px)}95%,100%{transform:translateY(0)}}
+@keyframes steam{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translateY(-200px) scale(1.6);opacity:0}}
+@keyframes rattle{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-8px) rotate(-2deg)}60%{transform:translateY(-4px) rotate(2deg)}}
+@keyframes whisk{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+@keyframes slosh{0%,100%{transform:scaleX(1) translateX(0)}50%{transform:scaleX(.92) translateX(20px)}}
+@keyframes chop{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}
+@keyframes coin{0%,10%{opacity:0}20%,90%{opacity:1}100%{opacity:0}}
+@keyframes tick{to{transform:rotate(360deg)}}
+@keyframes drift{from{transform:translateX(-1700px)}to{transform:translateX(1500px)}}
+@keyframes pour{0%,10%{transform:rotate(0)}35%,75%{transform:rotate(50deg)}95%,100%{transform:rotate(0)}}
+@keyframes grain{0%,35%{transform:translateY(0);opacity:0}40%{opacity:1}75%{transform:translateY(200px);opacity:1}76%,100%{opacity:0}}
+@keyframes wobble{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes squash{0%,100%{transform:scale(1,1) translateY(0)}20%{transform:scale(1.12,.86)}50%{transform:scale(.94,1.06) translateY(-60px)}80%{transform:scale(1.08,.92)}}
+.gr-fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick .28s ease-in-out infinite alternate}.fy-bub:nth-child(2){animation-delay:-.5s}.fy-bub:nth-child(3){animation-delay:-1.1s}
+.fy-bub:nth-child(4){animation-delay:-.8s}.fy-bub:nth-child(5){animation-delay:-.2s}
+.sm-puff:nth-child(2){animation-delay:-.8s}.sm-puff:nth-child(3){animation-delay:-1.6s}
+.st-fl:nth-of-type(2n){animation-delay:-.15s}.gr-fl:nth-child(3n){animation-delay:-.12s}
+.gr-fl:nth-child(4n+1){animation-duration:.36s}</style><g class="gr-in"><polygon points="80,520 120,80 1080,80 1120,520" fill="#2E2E33"/><polygon points="160,480 200,140 1000,140 1040,480" fill="#3A3A3E"/><rect x="440" y="32.0" width="320" height="24.0" fill="#8E939B"/></g><g class="gr-flames"><polygon class="gr-fl" points="180,520 220,410.0 260,520" fill="#E8862F"/><polygon class="gr-fl" points="200,520 220,456.0 240,520" fill="#F2D64B"/><polygon class="gr-fl" points="340,520 380,410.0 420,520" fill="#E8862F"/><polygon class="gr-fl" points="360,520 380,456.0 400,520" fill="#F2D64B"/><polygon class="gr-fl" points="500,520 540,410.0 580,520" fill="#E8862F"/><polygon class="gr-fl" points="520,520 540,456.0 560,520" fill="#F2D64B"/><polygon class="gr-fl" points="660,520 700,410.0 740,520" fill="#E8862F"/><polygon class="gr-fl" points="680,520 700,456.0 720,520" fill="#F2D64B"/><polygon class="gr-fl" points="820,520 860,410.0 900,520" fill="#E8862F"/><polygon class="gr-fl" points="840,520 860,456.0 880,520" fill="#F2D64B"/><polygon class="gr-fl" points="980,520 1020,410.0 1060,520" fill="#E8862F"/><polygon class="gr-fl" points="1000,520 1020,456.0 1040,520" fill="#F2D64B"/></g><g class="gr-grate"><rect x="80" y="492.0" width="1040" height="28.0" fill="#8A3A1E"/><rect x="120" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="200" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="280" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="360" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="440" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="520" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="600" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="680" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="760" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="840" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="920" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="1000" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/><rect x="1080" y="468.0" width="16.0" height="52.0" fill="#4A4B50"/></g><rect x="80" y="520" width="1040" height="200" fill="#2A2A2D"/><rect x="80" y="520" width="1040" height="24.0" fill="#55565B"/><rect x="260" y="600" width="60" height="48.0" fill="#D7D9DD"/><rect x="570.0" y="600" width="60" height="48.0" fill="#D7D9DD"/><rect x="880" y="600" width="60" height="48.0" fill="#D7D9DD"/><rect x="160" y="720" width="50.0" height="160" fill="#55565B"/><rect x="990.0" y="720" width="50.0" height="160" fill="#55565B"/><g class="gr-lid" transform="scale(1 0)"><polygon points="80,520 120,360 280,280 920,280 1080,360 1120,520" fill="#1F1F22"/><rect x="80" y="500" width="1040" height="20" fill="#3A3A3E"/><rect x="440" y="230.0" width="320" height="24.0" fill="#8E939B"/><rect x="460" y="230.0" width="20" height="60" fill="#8E939B"/><rect x="720" y="230.0" width="20" height="60" fill="#8E939B"/><circle cx="600" cy="400" r="32.0" fill="#D7D9DD"/><rect x="596.0" y="376.0" width="8.0" height="28.0" fill="#C9463D"/></g></svg>
